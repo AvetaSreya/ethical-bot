@@ -1,0 +1,25 @@
+{
+  "test@example.com": [
+    {
+      "source": "LinkedIn 2016",
+      "password": "123456",
+      "breach_date": "2016-05-12",
+      "risk": "High"
+    },
+    {
+      "source": "Adobe 2013",
+      "password": "password",
+      "breach_date": "2013-10-04",
+      "risk": "Medium"
+    }
+  ],
+
+  "john@gmail.com": [
+    {
+      "source": "MyFitnessPal",
+      "password": "john2020",
+      "breach_date": "2018-02-28",
+      "risk": "High"
+    }
+  ]
+}

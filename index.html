@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethical Data Breach Alert Dashboard</title>
+
+    <style>
+        body {
+            background: #000;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: #111;
+            padding: 30px;
+            border-radius: 15px;
+            width: 650px;
+            text-align: center;
+            box-shadow: 0px 0px 20px #00ffff55;
+        }
+
+        h1 {
+            color: cyan;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 80%;
+            padding: 15px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        button {
+            padding: 15px 20px;
+            background: cyan;
+            color: black;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        #result {
+            margin-top: 25px;
+            text-align: left;
+        }
+
+        .loading {
+            color: yellow;
+            font-size: 18px;
+        }
+
+        /* Breach cards */
+        .breach-card {
+            padding: 15px;
+            background: #222;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            animation: slideIn 0.3s ease;
+        }
+
+        .breach-card.high { background: #ffdddd; color: black; border-left: 6px solid red; }
+        .breach-card.medium { background: #fff3cd; color: black; border-left: 6px solid orange; }
+        .breach-card.low { background: #d4edda; color: black; border-left: 6px solid green; }
+
+        @keyframes slideIn {
+            from { transform: translateY(10px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Popup alert */
+        .popup {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #ff4444;
+            padding: 15px 20px;
+            color: white;
+            border-radius: 10px;
+            font-size: 18px;
+            display: none;
+            animation: popIn 0.4s ease;
+        }
+
+        @keyframes popIn {
+            from { opacity: 0; transform: scale(0.7); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Ethical Data Breach Alert Dashboard</h1>
+
+        <input type="text" id="emailInput" placeholder="Enter your email..." />
+        <button onclick="checkBreach()">Check</button>
+
+        <div id="result"></div>
+    </div>
+
+    <!-- Popup Alert -->
+    <div id="popup-alert" class="popup"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
